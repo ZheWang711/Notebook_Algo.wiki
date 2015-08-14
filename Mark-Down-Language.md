@@ -1,18 +1,19 @@
 ## Mark down language
+****
 #### Block Elements
-* To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by **one or more blank lines** will be parsed as paragraphs.
-* Break line: `space + space + enter`
-* Header: `# header` You mays end your header with any number of `#`  
-* block quotes: prefixing the **first line** of each paragraph need to quote with `>`  
+* To create a **paragraph**, simply create a block of text that is not separated by one or more blank lines. Blocks of text **separated by one or more blank lines** will be parsed as paragraphs.
+* **Break line**: `space + space + enter`
+* **Header**: `# header` You mays end your header with any number of `#`  
+* **block quotes**: prefixing the **first line** of each paragraph need to quote with `>`  
   block quote example
 
   >full reference  
   https://github.com/adam-p/markdown-here/wiki
-* lists
+* **lists**
     * ordered lists: prefix each line with a number
     * unordered lists: prefix each line with `*`,`+`, or `-`
     * list iterms can contain multiple paragraphs, however it must be indented by at least 4 spaces
-* code blocks  
+* **code blocks**  
 
   >**code**   
 \`\`\`  python  
@@ -22,8 +23,21 @@ print('hello world')
   ```python
   print('hello world')
   ```
-* Horizontal rules: three or more `*` or `_`  
+* **Horizontal rules**: three or more `*` or `_`  
 
   > **example**
 ****
 
+****
+#### Span Elements
+* **Inline link** `[[text|internal-ref]]`
+* **Reference link** `[GitHub](https://github.com/)`
+* **Italics** `*italics text*`
+* **Bold** `**bold text**`
+* **Code** wrap the code in **\`\`**
+* **Image** `![alt text](link)`
+
+****
+#### Miscellaneous 
+* **Automatic Links**: `<https://github.com>` <https://github.com>
+* **Escaping**: using `\`
