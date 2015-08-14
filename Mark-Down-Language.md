@@ -1,7 +1,9 @@
 ## Mark down language
 ****
 #### contents
-* [Block Elements](#Block-Elements)
+* [Block Elements](#block-elements)
+* [Span Elements](#span-elements)
+* [Miscellaneous ](#miscellaneous)
 
 ****
 #### Block Elements
