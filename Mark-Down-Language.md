@@ -55,9 +55,11 @@ print('hello world')
 This is how the [Content](#contents) section in this page is established.  
 **Example**  
 If you have a wiki page named `Questions.md` and you create heading tags `## Latest` and `### Ask Your Question`, working links would be like this:  
+
     *From the same page:*
     * `[See the latest questions](#latest)`
-    * `[Ask Me Something](#ask-your-question)`
+    * `[Ask Me Something](#ask-your-question)`  
+
     *From a different page:*
     * `[See the latest questions](Questions#latest)`
     * `[Ask Me Something](Questions#ask-your-question)`
