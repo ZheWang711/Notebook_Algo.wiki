@@ -1,2 +1,2 @@
 # My Notebook
-## [[Markdown Languages|Mark Down Language]]
+### [[Markdown Language|Mark Down Language]]
