@@ -50,7 +50,7 @@ print('hello world')
 * **Escaping**: using `\`
 
 ****
-####  Tricks
+####  Tricks  
 * **Internal Reference**: use all lowercase in the anchor portion of the URL.  
 This is how the [Content](#contents) section in this page is established.  
 **Example**  
