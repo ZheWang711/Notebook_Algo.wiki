@@ -1,5 +1,5 @@
 ## Contents
-#### [Adjancy-Map Data Structure](#adjancy-map-data-structure)
+* **[Adjancy-Map Data Structure](#adjancy-map-data-structure)**
 
 ----
 ## Adjancy-Map Data Structure
