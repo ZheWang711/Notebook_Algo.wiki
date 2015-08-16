@@ -72,3 +72,20 @@ Remove Edge | O(1) exp.
     * identify network bottlenecks / weakness
     * image sefmentation
     * community detection in social networks
+#### Karger's Random Contraction Algorithm
+```
+while there are more than 2 vertices:
+  pick a remaining edge (u, v) uniformly at random
+  merge (contract) u and v into a single vertexd
+  remove self-loops
+return cut represented by final 2 vertices
+```
+full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blob/master/programming_home_3.py) in Python, using union-set to improve the performance.
+* using union-set to represent "large vertices".
+* maintain a list to remember vertices/sets that are not merged yet
+* when two vertices are mergering (randomly choosing from the vertices/sets list) , `union` the corresponding sets
+* maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are  
+merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in edge A,  
+the other node in edge B)
+
+
