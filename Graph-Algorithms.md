@@ -84,8 +84,6 @@ full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blo
 * using union-set to represent "large vertices".
 * maintain a list to remember vertices/sets that are not merged yet
 * when two vertices are mergering (randomly choosing from the vertices/sets list) , `union` the corresponding sets
-* maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are  
-merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in edge A,  
-the other node in edge B)
+* maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in edge A, the other node in edge B)
 
 
