@@ -80,7 +80,7 @@ while there are more than 2 vertices:
   remove self-loops
 return cut represented by final 2 vertices
 ```
-full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blob/master/programming_home_3.py) in Python, using union-set to improve the performance.
+Full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blob/master/programming_home_3.py) in Python, using union-set to improve the performance.
 * Using union-set to represent "large vertices".
 * Maintain a list to remember vertices/sets that are not merged yet
 * `merge`: when two vertices are mergering (randomly choosing from the vertices/sets list then *remove* from the list) , `union` the corresponding sets, then *add* the new set to the list.
