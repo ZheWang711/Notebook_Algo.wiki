@@ -58,8 +58,8 @@ Remove Edge | O(1) exp.
 
 ----
 ## Min Cut Problem
-**Cut**:  A cut of graph (V, E) is a partition of V into two non-empty sets A and B.  
 
+**Cut**:  A cut of graph (V, E) is a partition of V into two non-empty sets A and B.  
 **Crossing Edges**: those edges with
 * one endpoint in each of (A, B) [undirected]
 * tail in A and head in B [directed]
