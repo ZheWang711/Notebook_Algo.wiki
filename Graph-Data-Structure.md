@@ -3,7 +3,7 @@
 ## Adjancy-Map implementation  
 #### Concepts
 
-![adjanbcy-map](https://raw.githubusercontent.com/ZheWang711/Notebook/master/static/graph-adjancy-map.png)
+![adjanbcy-map](https://raw.githubusercontent.com/ZheWang711/Notebook/master/static/graph-adjancy-map-high-qual.png)
 
 Specifically, for each vertex v, we maintain a collection **I(v)**, called the *incidence collection of v*, whose entries are **edges incident to v**. In adjancy map, we use a hash-based map (*Python Dictionary*)  to implement *I(v)*.  
 For each vertex v.
