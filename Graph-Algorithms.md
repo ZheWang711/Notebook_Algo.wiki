@@ -1,6 +1,8 @@
 ## Contents
+#### [Adjancy-Map Data Structure](#adjancy-map-data-structure)
 
-## Adjancy-Map implementation  
+----
+## Adjancy-Map Data Structure
 #### Concepts
 
 ![adjanbcy-map](https://raw.githubusercontent.com/ZheWang711/Notebook/master/static/graph-adjancy-map-high-qual.png)
