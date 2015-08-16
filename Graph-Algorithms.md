@@ -84,7 +84,7 @@ return cut represented by final 2 vertices
 Full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blob/master/programming_home_3.py) in Python, using union-set to improve the performance.
 * Using union-set to represent "large vertices".
 * Maintain a list to remember vertices/sets that are not merged yet
-* `merge`: when two vertices are mergering (randomly choosing from the vertices/sets list then *remove* from the list) , `union` the corresponding sets, then *add* the new set to the list.
-* `remove self loop`: Maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in edge A, the other node in edge B)
+* `merge`: when two vertices are mergering (randomly choosing 2 'vertices' from the vertices/sets list then *remove* them from the list) , `union` the corresponding vertices, then *add* the new vertex into the list.
+* `remove self loop`: Maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in set A, the other node in set B)
 
 
