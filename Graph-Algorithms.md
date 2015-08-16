@@ -1,5 +1,6 @@
 ## Contents
 * **[Adjancy-Map Data Structure](#adjancy-map-data-structure)**
+* **[Min-Cut Problem](#min-cut-problem)**
 
 ----
 ## Adjancy-Map Data Structure
@@ -54,6 +55,10 @@ Insert Vertex | O(1)
 Insert Edge | O(1) exp.
 Remove Vertex | O(d<sub>v</sub> )
 Remove Edge | O(1) exp.
+
+----
+## Min Cut Problem
+Cut: 
 
 
 
