@@ -72,6 +72,7 @@ Remove Edge | O(1) exp.
     * identify network bottlenecks / weakness
     * image sefmentation
     * community detection in social networks
+
 #### Karger's Random Contraction Algorithm
 ```
 while there are more than 2 vertices:
