@@ -70,7 +70,7 @@ Remove Edge | O(1) exp.
 * GOAL: Compute a aut with fewest number of crossing edges
 * Applications:
     * identify network bottlenecks / weakness
-    * image sefmentation
+    * image segmentation
     * community detection in social networks
 
 #### Karger's Random Contraction Algorithm
@@ -88,3 +88,22 @@ Full [implementation](https://github.com/ZheWang711/DataStructures_in_Python/blo
 * `remove self loop`: Maintain a variable to remember the number of 'eliminating' edges during merging process when two vertices are merging, the number of 'eliminating edges' is the count of edges crossing the two sets (one node in set A, the other node in set B)
 
 
+#### Correncness Analysis  
+> **Suppose:**  
+Cut is (A, B) is one of the correct answer.  
+**F** is the set of edges crossing A and B.  
+**S(i)** is the event that an edge of *F* is is contracted in iteration i.
+**k** is the number of edges crossing A and B.
+**m** is the number of edges.
+**n** is the number of vertices.
+
+```
+P[output is A and B] = P[never contracts an edge of F] = P[ S(1) and S(2) and ... and S(n-1)] 
+```
+##### Key Obervation: 
+` m >= 0.5 * k * n `  
+Proof:  
+1. Consider each vertex as a cut (i.e. cut{v}, cut{G-v}), since k is min cut number ,
+then we have `degree[v] >= k` for each vertex v.  
+2. The sum of degree for each vertex, SUM, in G, we have `SUM >= kn` and `SUM = 2 * m`  
+3. Combine the 2 equations in *step 2*, we have `m >= 0.5 * k * n`, **QED.**
