@@ -109,7 +109,7 @@ then we have `degree[v] >= k` for each vertex v.
 3. Combine the 2 equations in *step 2*, we have `m >= 0.5 * k * n`, **QED.**
 
 ##### Probability of succeed
-
+![Karger Proof](https://raw.githubusercontent.com/ZheWang711/Notebook/master/static/karger-correctness.png)
 
 **Summary**
 
