@@ -164,7 +164,46 @@ def connecting_components(self):
             cnt += 1
 ```
 #### Depth First Search
+2 time stamps (implemented by global variable) for each vertex:
+  * `u.d`: the time when the vertex is discovered. 
+  * `u.f`: the time when the vertex is finished explored (all adjacent vertices are finished). 
 
+2 means of implementation:
+* using stack
+```python
+def DFS(self, source):
+    """
+    Depth first search using stack
+    :param source: the source vertex object
+    reference: http://www.egr.unlv.edu/~larmore/Courses/CSC477/bfsDfs.pdf
 
+    This DFS Algorithm maintain a stack S, whose values are tuples, with
+    (vertex v, a list a unexplored neighbour vertices of v).
 
+    Vertex v is in the stack if and only if there is at least one neighbour of v that is remain unexplored
+    """
+    time = 1
+    source.d = time
+    #source.no_level_explore()
+    print('time {0}: vertex {1} discover'.format(source.d, source.id))
+    source.is_explored = True
+    S = [(source, randomize(list(self.outgoing[source].keys())))]
+
+    while len(S) != 0:
+        vertex, neighbours = S.pop()
+        if len(neighbours) == 0:
+            time += 1
+            vertex.f = time
+            print('time {0}: vertex {1} finished'.format(vertex.f, vertex.id))
+        if len(neighbours) != 0:
+            tmp = neighbours[0]
+            del neighbours[0]
+            S.append((vertex, neighbours))
+            tmp.is_explored = True
+            tmp_neighbours = randomize([ver for ver in self.outgoing[tmp].keys() if not ver.is_explored])
+            S.append((tmp, tmp_neighbours))
+            time += 1
+            tmp.d = time
+            print('time {0}: vertex {1} discover'.format(tmp.d, tmp.id))
+```
 
