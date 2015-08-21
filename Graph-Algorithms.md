@@ -1,6 +1,8 @@
 ## Contents
 * **[Adjancy-Map Data Structure](#adjancy-map-data-structure)**
 * **[Min-Cut Problem](#min-cut-problem)**
+* **[BFS](#breadth-first-search)
+* **[DFS](#depth-first-search)
 
 ----
 ## Adjancy-Map Data Structure
@@ -127,7 +129,7 @@ The BFS algorithm can explore the vertices that are reachable from *source s* la
 Running time *O(m + n)*.  
 
 ##### BFS Implementation
-The main part of BFS algorithm is a while loop, which maintain a queue `Q` to manage the set of frontier vertices(the explored vertices that have not yet had there adjacency list fully explored).  
+The main part of BFS algorithm is a while loop, which maintain a queue `Q` to manage the set of frontier vertices(the **explored vertices that have not yet had there adjacency list fully explored**).  
 Loop invariant: At each begin time of the `while` loop the queue `Q` consists of the set of frontier vertices.
 ```
 BFS(G, s):
@@ -150,6 +152,19 @@ BFS(G, s):
 * During the execution of BFS, we define a predecessor subgraph G' of G, where **G' = (V', E')**; and **V' = {v in V where v.pi != None} U {s}**, and **E' = {(v.pi, v): v in V' -{s}}**. The subgraph G' is a breadth first tree: **V'** consists all vertices reachable from `s` and **G'** contains a unique simple path from `s` to `v` that is also a shortest path from `s` to `v` in **G**.  
 
 ![bread-first-tree figure](https://raw.githubusercontent.com/ZheWang711/Notebook_Algo/master/static/BFS-tree.png)
+
+##### Compute connected components in **undirected graph**
+```python
+def connecting_components(self):
+    cnt = 1
+    for i in self.outgoing.keys():
+        if not i.is_explored:
+            print("component {0}".format(cnt))
+            self.BFS(i)
+            cnt += 1
+```
+#### Depth First Search
+
 
 
 
