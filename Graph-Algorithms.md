@@ -148,7 +148,8 @@ BFS(G, s):
 * During execution, BFS discovers every vertex `v` in **V** that are reachable from `s`
 * Upon termination, for each `v` in **V** that are reachable from `s`, `v.d` = distance from `s` to `v`.
 * During the execution of BFS, we define a predecessor subgraph G' of G, where **G' = (V', E')**; and **V' = {v in V where v.pi != None} U {s}**, and **E' = {(v.pi, v): v in V' -{s}}**. The subgraph G' is a breadth first tree: **V'** consists all vertices reachable from `s` and **G'** contains a unique simple path from `s` to `v` that is also a shortest path from `s` to `v` in **G**.  
-!(bread-first-tree figure)[https://raw.githubusercontent.com/ZheWang711/Notebook_Algo/master/static/BFS-tree.png]
+
+![bread-first-tree figure](https://raw.githubusercontent.com/ZheWang711/Notebook_Algo/master/static/BFS-tree.png)
 
 
 
