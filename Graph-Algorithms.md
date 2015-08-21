@@ -117,3 +117,38 @@ Iteration Time | Pr[all fall]
 --- | ---
 n^2 | 1/e
 n^2ln(n) | 1/n
+
+----
+
+## Graph Search  
+#### Breadth First Search  
+
+The BFS algorithm can explore the vertices that are reachable from *source s* layer by layer. It can compute the *connected components of undirected graphs*, and the *distance* from *s* to each reachable vertices.  
+Running time *O(m + n)*.  
+
+##### BFS Implementation
+The main part of BFS algorithm is a while loop, which maintain a queue `Q` to manage the set of frontier vertices(the explored vertices that have not yet had there adjacency list fully explored).  
+Loop invariant: At each begin time of the `while` loop the queue `Q` consists of the set of frontier vertices.
+```
+BFS(G, s):
+  mark all vertices in G unexplored
+  mark s as explored
+  s.d = 0
+  s.pi = None
+  Q = queue(s)
+  while Q is not empty:
+    u = Q.deque()
+    for each v in u.neighbours():
+      if v is not explored:
+        v.explore()
+        v.d = u.d + 1
+        v.pi = u
+```
+##### Properties
+* During execution, BFS discovers every vertex `v` in **V** that are reachable from `s`
+* Upon termination, for each `v` in **V** that are reachable from `s`, `v.d` = distance from `s` to `v`.
+* During the execution of BFS, we define a predecessor subgraph G' of G, where **G' = (V', E')**; and **V' = {v in V where v.pi != None} U {s}**, and **E' = {(v.pi, v): v in V' -{s}}**. The subgraph G' is a breadth first tree: **V'** consists all vertices reachable from `s` and **G'** contains a unique simple path from `s` to `v` that is also a shortest path from `s` to `v` in **G**.  
+!(bread-first-tree figure)[https://raw.githubusercontent.com/ZheWang711/Notebook_Algo/master/static/BFS-tree.png]
+
+
+
