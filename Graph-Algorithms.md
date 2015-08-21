@@ -1,8 +1,8 @@
 ## Contents
 * **[Adjancy-Map Data Structure](#adjancy-map-data-structure)**
 * **[Min-Cut Problem](#min-cut-problem)**
-* **[BFS](#breadth-first-search)
-* **[DFS](#depth-first-search)
+* **[BFS](#breadth-first-search)**
+* **[DFS](#depth-first-search)**
 
 ----
 ## Adjancy-Map Data Structure
