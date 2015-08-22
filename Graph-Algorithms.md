@@ -237,6 +237,6 @@ for every edge (s, v):
   if v not yet explored
     mark v explored
     DFS(G, v)
-  set f(s) = current_label
-  current label -= 1
+set f(s) = current_label
+current label -= 1
 ```
