@@ -226,17 +226,17 @@ def DFS_r(self, source):
 ##### Topological sort
 ```
 DFS-loop(G):
-mark all nodes as unexplored
+  mark all nodes as unexplored
   current_label = n    [to keep track of the ordering]
   for each vertex
     if v not yet explored:
       DFS(G, v)
 
 DFS(G, s):
-for every edge (s, v):
-  if v not yet explored
-    mark v explored
-    DFS(G, v)
-set f(s) = current_label
-current label -= 1
+  for every edge (s, v):
+    if v not yet explored
+      mark v explored
+      DFS(G, v)
+  set f(s) = current_label
+  current label -= 1
 ```
