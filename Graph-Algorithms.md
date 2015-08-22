@@ -184,7 +184,6 @@ def DFS(self, source):
     """
     time = 1
     source.d = time
-    #source.no_level_explore()
     print('time {0}: vertex {1} discover'.format(source.d, source.id))
     source.is_explored = True
     S = [(source, randomize(list(self.outgoing[source].keys())))]
