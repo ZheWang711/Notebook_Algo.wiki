@@ -223,3 +223,20 @@ def DFS_r(self, source):
         source.f = self.time
         print('time {0} finish {1}'.format(source.f, source.id))
 ```
+##### Topological sort
+```
+DFS-loop(G):
+mark all nodes as unexplored
+current_label = n    [to keep track of the ordering]
+for each vertex
+  if v not yet explored:
+    DFS(G, v)
+
+DFS(G, s):
+for every edge (s, v):
+  if v not yet explored
+    mark v explored
+    DFS(G, v)
+  set f(s) = current_label
+  current label -= 1
+```
