@@ -227,10 +227,10 @@ def DFS_r(self, source):
 ```
 DFS-loop(G):
 mark all nodes as unexplored
-current_label = n    [to keep track of the ordering]
-for each vertex
-  if v not yet explored:
-    DFS(G, v)
+  current_label = n    [to keep track of the ordering]
+  for each vertex
+    if v not yet explored:
+      DFS(G, v)
 
 DFS(G, s):
 for every edge (s, v):
