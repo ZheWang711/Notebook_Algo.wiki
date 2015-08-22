@@ -206,4 +206,21 @@ def DFS(self, source):
             tmp.d = time
             print('time {0}: vertex {1} discover'.format(tmp.d, tmp.id))
 ```
-
+* recursive implementation
+```python
+def DFS_r(self, source):
+        """
+        Depth first search recursive implementation
+        """
+        source.d = self.time
+        self.time += 1
+        source.d = self.time
+        source.is_explored = True
+        print('time {0} discover {1}'.format(source.d, source.id))
+        for i in self.outgoing[source].keys():
+            if not i.is_explored:
+                self.DFS_r(i)
+        self.time += 1
+        source.f = self.time
+        print('time {0} finish {1}'.format(source.f, source.id))
+```
